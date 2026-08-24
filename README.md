@@ -1,4 +1,4 @@
-# Ali Hassan – Flutter Developer Portfolio
+# Ali Hassan – Flutter Developer Portlio
 
 Modern, clean and professional personal portfolio built with **Flutter Web**.
 
