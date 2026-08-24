@@ -61,7 +61,7 @@ class HeroSection extends StatelessWidget {
                       flex: 2,
                       child: _ProfileImage(
                         isDark: isDark,
-                        size: AppSize.width * 0.18,
+                        size: AppSize.width * 0.28,
                       ),
                     ),
                   ],
