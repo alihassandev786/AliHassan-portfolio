@@ -2,5 +2,5 @@
 command = "flutter build web --release"
 publish = "build/web"
 
-[build.environment]
-FLUTTER_VERSION = "3.35.0"
+[[plugins]]
+package = "netlify-plugin-flutter"
