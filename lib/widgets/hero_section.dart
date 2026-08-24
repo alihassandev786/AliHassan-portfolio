@@ -35,7 +35,7 @@ class HeroSection extends StatelessWidget {
                   children: [
                     _ProfileImage(
                       isDark: isDark,
-                      size: AppSize.width * 0.42,
+                      size: AppSize.width * 0.7,
                     ),
                     SizedBox(height: AppSize.height * 0.04),
                     _TextContent(
