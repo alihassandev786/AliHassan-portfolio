@@ -7,7 +7,7 @@ https://github.com/alihassandev786
 
 Modern, clean and professional personal portfolio built with **Flutter Web**.
 
-Designed for a junior / early-career Flutter developer (6+ months experience, 10+ projects).
+Designed for a junior / early-career Flutter developer (1+ Year experience, 15+ projects).
 
 ---
 

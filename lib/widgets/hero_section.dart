@@ -9,7 +9,6 @@ import 'app_size.dart';
 class HeroSection extends StatelessWidget {
   final bool isMobile;
   final VoidCallback onViewProjects;
-
   const HeroSection({
     super.key,
     required this.isMobile,
@@ -71,7 +70,6 @@ class HeroSection extends StatelessWidget {
     );
   }
 }
-
 class _TextContent extends StatelessWidget {
   final bool isDark;
   final bool isMobile;

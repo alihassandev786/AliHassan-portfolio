@@ -8,13 +8,13 @@ class PersonalInfo {
   static const String tagline =
       'Building modern, responsive and user-friendly mobile applications with Flutter and Dart.';
 
-  static const String experience = '6+ months';
-  static const String projectsCount = '10+';
+  static const String experience = '1+ Year';
+  static const String projectsCount = '15+';
 
   static const String about = '''
-I'm a Flutter Developer with 6+ months of practical experience, focused on building modern mobile applications and continuously improving my development skills through real-world projects.
+I'm a Flutter Developer with 1+ Year of practical experience, focused on building modern mobile applications and continuously improving my development skills through real-world projects.
 
-I enjoy creating clean, responsive UIs and working with Firebase and REST APIs. Over the past months I've completed 10+ Flutter projects that helped me strengthen my understanding of state management, API integration, and good app architecture.
+I enjoy creating clean, responsive UIs and working with Firebase and REST APIs. Over the past months I've completed 15+ Flutter projects that helped me strengthen my understanding of state management, API integration, and good app architecture.
 
 I'm currently pursuing Software Engineering at Virtual University of Pakistan and looking forward to growing further as a Flutter developer.
 ''';
@@ -24,7 +24,6 @@ I'm currently pursuing Software Engineering at Virtual University of Pakistan an
   static const String github = 'https://github.com/alihassandev786'; // ← replace
   static const String linkedin = 'https://www.linkedin.com/in/ali-hassan-400802389/'; // ← replace
   static const String whatsapp = '923296269765'; // ← replace
-
   // CV path (put your PDF inside assets/cv/)
   static const String cvAssetPath = 'assets/cv/mycv (2).pdf';
   // CV - Google Drive link (Web + Mobile dono ke liye)
